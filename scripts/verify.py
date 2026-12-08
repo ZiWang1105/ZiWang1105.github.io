@@ -48,11 +48,11 @@ def main():
         elif url.fragment:
             assert url.fragment in page.ids, f'Broken anchor: {ref}'
     data = json.loads((ROOT / 'data/publications.json').read_text())
-    expected = {'grail', 'sonic', 'doorman', 'viral', 'safehydra', 'chatsim', 'tbp-former'}
+    expected = {'spoton', 'grail', 'sonic', 'doorman', 'viral', 'safehydra', 'chatsim', 'tbp-former'}
     actual = {p['id'] for p in data['papers'] if p['selected']}
     assert actual == expected, actual
-    assert len(page.papers) == len(data['papers']) == 18
-    assert len(page.videos) == 10
+    assert len(page.papers) == len(data['papers']) == 19
+    assert len(page.videos) == 11
     for paper in data['papers']:
         assert (ROOT / f'assets/teasers/{paper["id"]}-poster.jpg').is_file(), f'Missing research image: {paper["id"]}'
     assert 'paper-typographic' not in source, 'Every paper must have an animation or a method figure.'

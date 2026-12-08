@@ -43,7 +43,7 @@ function setup({ reduced = false, saveData = false, query = '' } = {}) {
   };
 }
 const page = setup();
-assert.equal(page.visible().length, 7);
+assert.equal(page.visible().length, 8);
 assert.ok(page.visible().every(p => p.dataset.selected === 'true'));
 const sonic = page.visible().find(p => p.id === 'paper-sonic');
 assert.ok(sonic, 'SONIC should appear in the default Selected view');
@@ -63,9 +63,9 @@ assert.deepEqual(page.visible().map(p => p.id), ['paper-sonic']);
 page.click('[data-filter="selected"]');
 assert.deepEqual(page.visible().map(p => p.id), ['paper-sonic']);
 page.search('');
-assert.equal(page.visible().length, 7);
+assert.equal(page.visible().length, 8);
 page.click('[data-filter="all"]');
-assert.equal(page.visible().length, 18);
+assert.equal(page.visible().length, 19);
 page.search('Beyond Textual Chain-of-Thought');
 assert.deepEqual(page.visible().map(p => p.id), ['paper-av-cot-survey']);
 const survey = page.visible()[0];
@@ -82,12 +82,12 @@ page.click('[data-filter="selected"]');
 assert.equal(page.visible().length, 0);
 assert.equal(page.document.querySelector('#empty-results').hidden, false);
 page.search('');
-assert.equal(page.visible().length, 7);
+assert.equal(page.visible().length, 8);
 page.search('CVPR 2024');
 assert.equal(page.visible().length, 1);
 assert.equal(page.visible()[0].id, 'paper-chatsim');
 page.search('Zi Wang');
-assert.equal(page.visible().length, 7);
+assert.equal(page.visible().length, 8);
 page.click('#motion-toggle');
 assert.ok([...page.document.querySelectorAll('video')].every(v => !v.playing));
 page.click('#motion-toggle');
@@ -99,5 +99,5 @@ for (const options of [{ reduced: true }, { saveData: true }]) {
   assert.ok([...accessiblePage.document.querySelectorAll('video')].every(v => !v.playing));
   assert.equal(accessiblePage.document.querySelector('#motion-toggle').textContent, 'Play teasers');
 }
-assert.equal(setup({ query: '?papers=all' }).visible().length, 18);
+assert.equal(setup({ query: '?papers=all' }).visible().length, 19);
 console.log('PASS: Selected/All, survey metadata and figure, SONIC team credit and full authors, search by title/author/team/venue, empty results, deep link, pause/play, reduced motion, and data-saving behavior.');

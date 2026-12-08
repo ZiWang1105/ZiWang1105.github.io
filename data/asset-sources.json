@@ -1,6 +1,29 @@
 {
   "assets": [
     {
+      "file": "assets/teasers/spoton.mp4",
+      "source": "https://ziwang1105.github.io/spoton-website/assets/video/hero.mp4",
+      "bytes": 739915,
+      "media_type": "video/mp4",
+      "modification": "Full 13.10-second official hero video resized without cropping to 960 x 540 H.264, 30 fps, no audio, faststart enabled.",
+      "project_or_source_page": "https://ziwang1105.github.io/spoton-website/",
+      "width": 960,
+      "height": 540,
+      "duration_seconds": 13.1,
+      "codec": "h264"
+    },
+    {
+      "file": "assets/teasers/spoton-poster.jpg",
+      "source": "https://ziwang1105.github.io/spoton-website/assets/img/posters/hero.webp",
+      "bytes": 69953,
+      "media_type": "image/jpeg",
+      "modification": "Official hero poster resized without cropping to 960 x 540 and converted from WebP to JPEG.",
+      "project_or_source_page": "https://ziwang1105.github.io/spoton-website/",
+      "width": 960,
+      "height": 540,
+      "frames": 1
+    },
+    {
       "file": "assets/teasers/grail.mp4",
       "source": "https://research.nvidia.com/labs/dair/grail/static/videos/teaser.mp4",
       "bytes": 4662395,

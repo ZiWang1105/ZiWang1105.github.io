@@ -1,9 +1,10 @@
 {
   "scholar_url": "https://scholar.google.com/citations?user=0SuL2yUAAAAJ&hl=en",
   "scholar_status": "The identifier is linked in the existing repository. Direct retrieval was blocked (HTTP 429), so this is not a verified export of the complete Scholar profile.",
-  "completeness": "Eighteen distinct works are supported by the existing site and primary project, author, laboratory, arXiv, or publisher sources. This includes a separately listed challenge technical report and the recent survey added following Zi Wang’s correction. No exhaustive completeness claim is warranted because Scholar could not be retrieved.",
-  "selected_rule": "Include papers where Zi Wang is first author or explicitly marked as an equal-contribution co-first author, plus explicitly selected collaborations. The current selection contains six (co-)lead-authored papers and SONIC, a collaboration selected by Zi Wang.",
+  "completeness": "Nineteen distinct works are supported by the existing site and primary project, author, laboratory, arXiv, or publisher sources. This includes SpotOn, a separately listed challenge technical report, and the survey added following Zi Wang’s correction. No exhaustive completeness claim is warranted because Scholar could not be retrieved.",
+  "selected_rule": "Include papers where Zi Wang is first author or explicitly marked as an equal-contribution co-first author, plus explicitly selected collaborations. The current selection contains seven (co-)lead-authored papers and SONIC, a collaboration selected by Zi Wang.",
   "selected_ids": [
+    "spoton",
     "grail",
     "sonic",
     "doorman",
@@ -13,6 +14,34 @@
     "tbp-former"
   ],
   "papers": [
+    {
+      "id": "spoton",
+      "title": "SpotOn: From Visual Perception to Precise Physical Contact with a Mobile Billiards Robot",
+      "year": 2026,
+      "venue": "arXiv",
+      "selected": true,
+      "new_to_existing_site": true,
+      "authors": [
+        "Zi Wang",
+        "Bike Zhang",
+        "Haoru Xue",
+        "Wenli Xiao",
+        "Yen-Jen Wang",
+        "Shankar Sastry"
+      ],
+      "equal_first_authors": [],
+      "sources": [
+        "https://ziwang1105.github.io/spoton-website/",
+        "https://arxiv.org/abs/2612.09420"
+      ],
+      "links": {
+        "project": "https://ziwang1105.github.io/spoton-website/",
+        "paper": "https://arxiv.org/abs/2612.09420"
+      },
+      "media_label": "SpotOn",
+      "summary": "A mobile billiards robot combines onboard perception, coarse-to-fine aiming, and learned stroke correction for precise cue–ball contact.",
+      "notes": "The public project page and arXiv record agree on the title and six-author order, verified December 7, 2026. Zi Wang is first author, with no equal-contribution marks. The project lists code as coming soon, so no code link is shown."
+    },
     {
       "id": "ldip",
       "title": "Large Discrete Policy: Advancing Explicit Behavior Modeling with Stochastic Iterative Scoring",
@@ -682,7 +711,7 @@
   "verified_at": "2026-11-01",
   "caveats": [
     "The identifier is linked in the existing repository. Direct retrieval was blocked (HTTP 429), so this is not a verified export of the complete Scholar profile.",
-    "Eighteen distinct works are supported by the existing site and primary project, author, laboratory, arXiv, or publisher sources. This includes a separately listed challenge technical report and the recent survey added following Zi Wang’s correction. No exhaustive completeness claim is warranted because Scholar could not be retrieved.",
+    "Nineteen distinct works are supported by the existing site and primary project, author, laboratory, arXiv, or publisher sources. This includes SpotOn, a separately listed challenge technical report, and the survey added following Zi Wang’s correction. No exhaustive completeness claim is warranted because Scholar could not be retrieved.",
     "HAD is conservatively listed as arXiv because an ECCV claim was found only on secondary sources.",
     "The separately listed ICCV 2025 challenge report is not a peer-reviewed main-conference paper."
   ]
